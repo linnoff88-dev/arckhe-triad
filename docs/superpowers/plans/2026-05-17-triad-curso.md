@@ -15,7 +15,7 @@
 ## Estrutura de Arquivos
 
 ```
-/home/nmaldaner/projetos/triad/
+/home/nmaldaner/projetos/arckhe-triad/
 ├── index.html                          # Landing page do curso
 └── curso/
     ├── index.html                      # Índice geral (4 trilhas)
@@ -328,16 +328,16 @@ Tópicos:
 **Files:**
 - Read: `/home/nmaldaner/.claude/skills/formato-curso/references/MASTER_COMPLETO.md`
 - Read: `/home/nmaldaner/.claude/skills/formato-curso/references/CHECKLIST_REVISAO.md`
-- Create dirs: `triad/curso/trilha1/`, `trilha2/`, `trilha3/`, `trilha4/`
+- Create dirs: `arckhe-triad/curso/trilha1/`, `trilha2/`, `trilha3/`, `trilha4/`
 
 - [ ] Ler MASTER_COMPLETO.md completo (seções 3, 5, 6, 7, 8, 9, 10)
 - [ ] Ler CHECKLIST_REVISAO.md
 - [ ] Criar estrutura de diretórios:
 ```bash
-mkdir -p /home/nmaldaner/projetos/triad/curso/trilha1
-mkdir -p /home/nmaldaner/projetos/triad/curso/trilha2
-mkdir -p /home/nmaldaner/projetos/triad/curso/trilha3
-mkdir -p /home/nmaldaner/projetos/triad/curso/trilha4
+mkdir -p /home/nmaldaner/projetos/arckhe-triad/curso/trilha1
+mkdir -p /home/nmaldaner/projetos/arckhe-triad/curso/trilha2
+mkdir -p /home/nmaldaner/projetos/arckhe-triad/curso/trilha3
+mkdir -p /home/nmaldaner/projetos/arckhe-triad/curso/trilha4
 ```
 - [ ] Verificar checklist crítico do formato-curso antes de iniciar qualquer página
 
@@ -346,7 +346,7 @@ mkdir -p /home/nmaldaner/projetos/triad/curso/trilha4
 ### Task 1: Landing Page — `index.html` (raiz do projeto)
 
 **Files:**
-- Create: `/home/nmaldaner/projetos/triad/index.html`
+- Create: `/home/nmaldaner/projetos/arckhe-triad/index.html`
 
 **Conteúdo:**
 - Hero: "TRIAD — Automaçêo de IA Multi-Modelo com Hermes Agent"
@@ -369,7 +369,7 @@ mkdir -p /home/nmaldaner/projetos/triad/curso/trilha4
 ### Task 2: Curso Index — `curso/index.html`
 
 **Files:**
-- Create: `/home/nmaldaner/projetos/triad/curso/index.html`
+- Create: `/home/nmaldaner/projetos/arckhe-triad/curso/index.html`
 
 **Conteúdo:**
 - Header: "TRIAD — Trilhas de Aprendizado"
@@ -387,7 +387,7 @@ mkdir -p /home/nmaldaner/projetos/triad/curso/trilha4
 ### Task 3: Trilha 1 Index — `curso/trilha1/index.html`
 
 **Files:**
-- Create: `/home/nmaldaner/projetos/triad/curso/trilha1/index.html`
+- Create: `/home/nmaldaner/projetos/arckhe-triad/curso/trilha1/index.html`
 
 **Conteúdo:**
 - Cor: Emerald (`text-emerald-400`)
