@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Deploy técnico do TRIAD — GitHub Pages, GitHub Actions, versionamento semver e distribuiçêo para equipe">
@@ -11,7 +12,7 @@
       theme: {
         extend: {
           colors: {
-            primary: '#FACC15',
+            primary: '#6C67BD',
             dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
           }
         }
@@ -39,20 +40,20 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
 
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217, 119, 6, 0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217, 119, 6, 0.08); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217, 119, 6, 0.25); }
     html:not(.dark) .hover\:bg-amber-500\/30:hover { background-color: rgba(217, 119, 6, 0.18); }
 
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(161, 98, 7, 0.08); }
-    html:not(.dark) .border-primary\/40 { border-color: rgba(161, 98, 7, 0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
+    html:not(.dark) .border-primary\/40 { border-color: rgba(108, 103, 189, 0.35); }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
 
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
   
@@ -512,7 +513,7 @@ gh release create v1.0.0 \
   - Trilha 3 (Avançado) — 6 módulos
   - Trilha 4 (Escala) — 6 módulos
 
-  Deploy: https://linnoff88-dev.github.io/arckhe-/"
+  Deploy: https://linnoff88-dev.github.io/arckhe-triad/arckhe-/"
 
 # Patch posterior
 git tag -a v1.0.1 -m "Fix light-mode amber contrast"
@@ -585,7 +586,7 @@ gh release create v1.0.1 --notes "Ajuste de contraste WCAG AA em light mode"</co
       <div class="bg-dark-700/50 rounded-xl border border-dark-600 p-5 mb-6">
         <p class="text-xs text-neutral-500 mb-2 font-mono">Onboarding — bloco copy-paste do README</p>
         <pre class="text-sm text-neutral-300 font-mono leading-relaxed"><code># 1. Clone
-git clone https://github.com/linnoff88-dev/triad.git
+git clone https://github.com/linnoff88-dev/arckhe-triad.git
 cd triad
 
 # 2. Instalar Hermes globalmente
@@ -663,7 +664,7 @@ hermes status</code></pre>
         <p class="text-xs text-neutral-500 mb-2 font-mono">Plausible / Cloudflare Web Analytics no &lt;head&gt;</p>
         <pre class="text-sm text-neutral-300 font-mono leading-relaxed"><code>&lt;!-- Plausible (self-hosted ou cloud) --&gt;
 &lt;script defer
-  data-domain="https://linnoff88-dev.github.io"
+  data-domain="https://linnoff88-dev.github.io/arckhe-triad"
   src="https://plausible.io/js/script.js"&gt;&lt;/script&gt;
 
 &lt;!-- OU Cloudflare Web Analytics --&gt;
