@@ -321,18 +321,18 @@ gh api repos/linnoff88-dev/arckhe-triad/pages</code></pre>
         <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
           <h4 class="font-bold text-red-400 mb-4">✗ Paths absolutos (quebram)</h4>
           <ul class="space-y-2 text-neutral-300 text-sm font-mono">
-            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>&lt;link href="/style.css"&gt;</span></li>
-            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>&lt;img src="/assets/logo.png"&gt;</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>&lt;link href="/"&gt;</span></li>
+            <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>&lt;img src="/assets"&gt;</span></li>
             <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>&lt;a href="/curso/trilha1"&gt;</span></li>
             <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>fetch("/api/data.json")</span></li>
           </ul>
-          <p class="text-xs text-neutral-400 mt-3">Em <code>user.github.io/arckhe-triad/</code>, <code>/style.css</code> aponta para <code>user.github.io/style.css</code> — 404.</p>
+          <p class="text-xs text-neutral-400 mt-3">Em <code>user.github.io/arckhe-triad/</code>, <code>/</code> aponta para <code>user.github.io/</code> — 404.</p>
         </div>
         <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6">
           <h4 class="font-bold text-amber-400 mb-4">✓ Paths relativos (funcionam)</h4>
           <ul class="space-y-2 text-neutral-300 text-sm font-mono">
-            <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>&lt;link href="./style.css"&gt;</span></li>
-            <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>&lt;img src="./assets/logo.png"&gt;</span></li>
+            <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>&lt;link href="./"&gt;</span></li>
+            <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>&lt;img src="./assets"&gt;</span></li>
             <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>&lt;a href="../trilha1/index.html"&gt;</span></li>
             <li class="flex items-start space-x-2"><span class="text-amber-400">✓</span><span>fetch("./data.json")</span></li>
           </ul>
